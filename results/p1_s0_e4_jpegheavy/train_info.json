@@ -1,0 +1,53 @@
+{
+ "run": "p1_s0_e4_jpegheavy",
+ "mode": "p1",
+ "noise": "jpegheavy",
+ "seed": 0,
+ "bits": 256,
+ "size": 256,
+ "lambda_p": 0.0,
+ "target_psnr": 40.0,
+ "params": 882687,
+ "epochs": [
+  {
+   "epoch": 1,
+   "seconds": 134.05187726020813,
+   "steps": 625,
+   "loss": 0.17454647517353297,
+   "train_bitacc_noisy": 0.902124609375,
+   "alloc": [
+    1.0
+   ]
+  },
+  {
+   "epoch": 2,
+   "seconds": 164.571439743042,
+   "steps": 625,
+   "loss": 0.02202280330006033,
+   "train_bitacc_noisy": 0.990787109375,
+   "alloc": [
+    1.0
+   ]
+  },
+  {
+   "epoch": 3,
+   "seconds": 159.4009382724762,
+   "steps": 625,
+   "loss": 0.0262922067835927,
+   "train_bitacc_noisy": 0.987717578125,
+   "alloc": [
+    1.0
+   ]
+  },
+  {
+   "epoch": 4,
+   "seconds": 157.2576789855957,
+   "steps": 625,
+   "loss": 0.03918637977540493,
+   "train_bitacc_noisy": 0.98353515625,
+   "alloc": [
+    1.0
+   ]
+  }
+ ]
+}

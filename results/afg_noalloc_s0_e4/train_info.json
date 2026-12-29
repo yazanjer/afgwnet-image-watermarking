@@ -1,0 +1,52 @@
+{
+ "run": "afg_noalloc_s0_e4",
+ "mode": "afg_noalloc",
+ "seed": 0,
+ "bits": 256,
+ "size": 256,
+ "lambda_p": 0.0,
+ "target_psnr": 40.0,
+ "params": 882510,
+ "epochs": [
+  {
+   "epoch": 1,
+   "seconds": 95.3068516254425,
+   "steps": 625,
+   "loss": 0.5782657590389252,
+   "train_bitacc_noisy": 0.6157078125,
+   "alloc": [
+    1.0
+   ]
+  },
+  {
+   "epoch": 2,
+   "seconds": 470.5010130405426,
+   "steps": 625,
+   "loss": 0.03975606830269098,
+   "train_bitacc_noisy": 0.985533203125,
+   "alloc": [
+    1.0
+   ]
+  },
+  {
+   "epoch": 3,
+   "seconds": 469.399400472641,
+   "steps": 625,
+   "loss": 0.029213473919406534,
+   "train_bitacc_noisy": 0.989894140625,
+   "alloc": [
+    1.0
+   ]
+  },
+  {
+   "epoch": 4,
+   "seconds": 423.9114592075348,
+   "steps": 625,
+   "loss": 0.04801543650366366,
+   "train_bitacc_noisy": 0.982944921875,
+   "alloc": [
+    1.0
+   ]
+  }
+ ]
+}

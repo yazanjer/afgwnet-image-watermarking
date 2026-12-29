@@ -1,0 +1,52 @@
+{
+ "run": "p1_s1_e4",
+ "mode": "p1",
+ "seed": 1,
+ "bits": 256,
+ "size": 256,
+ "lambda_p": 0.0,
+ "target_psnr": 40.0,
+ "params": 882687,
+ "epochs": [
+  {
+   "epoch": 1,
+   "seconds": 161.53427386283875,
+   "steps": 625,
+   "loss": 0.18732013255059718,
+   "train_bitacc_noisy": 0.899053125,
+   "alloc": [
+    1.0
+   ]
+  },
+  {
+   "epoch": 2,
+   "seconds": 586.2558271884918,
+   "steps": 625,
+   "loss": 0.023081566613167525,
+   "train_bitacc_noisy": 0.9918734375,
+   "alloc": [
+    1.0
+   ]
+  },
+  {
+   "epoch": 3,
+   "seconds": 503.1775977611542,
+   "steps": 625,
+   "loss": 0.023858751520514487,
+   "train_bitacc_noisy": 0.991773828125,
+   "alloc": [
+    1.0
+   ]
+  },
+  {
+   "epoch": 4,
+   "seconds": 586.0726509094238,
+   "steps": 625,
+   "loss": 0.026924470880627632,
+   "train_bitacc_noisy": 0.9907734375,
+   "alloc": [
+    1.0
+   ]
+  }
+ ]
+}
